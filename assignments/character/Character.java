@@ -1,3 +1,5 @@
+package assignments.character;
+
 import java.util.Random;
 
 public class Character {
@@ -28,7 +30,6 @@ public class Character {
     }
 
     // Constructor 3: Copy Constructor
-    // assignments.character.Character гэж бүтэн бичсэнээр java.lang.Character-тай андуурагдахгүй
     public Character(assignments.character.Character other) {
         this.name = other.name;
         this.hp = other.hp;
@@ -58,9 +59,7 @@ public class Character {
 
     public static Character random(String name) {
         Random rand = new Random();
-        // 50-аас 150-ийн хооронд: rand.nextInt(150 - 50 + 1) + 50
         int randomHp = rand.nextInt(101) + 50; 
-        // 20-оос 100-ийн хооронд: rand.nextInt(100 - 20 + 1) + 20
         int randomMp = rand.nextInt(81) + 20;
         return new Character(name, randomHp, randomMp);
     }
